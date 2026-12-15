@@ -14,8 +14,8 @@
 
 ## 🔒 About the Egoist
 
-**Name:** Rayan El Makhzoumi
-**Alias:** iSaGiXxxx
+**Name:** iSagiXxx_01
+**Alias:** iSagiXxx_01
 **Role:** Developer
 **Mindset:** There is only one number that matters — #1
 **Status:** Locked in. Grinding every day.
